@@ -1,108 +1,250 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-<!-- Google tag (gtag.js) -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>るくのホームページ</title>
+<meta name="description" content="るく（ruku2008）の個人ホームページ。ミニゲームや便利なWebツールを公開しています。">
+<link rel="icon" href="./icon.jpg">
+<link rel="stylesheet" href="style.css">
+<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHP3X9RK8C"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-ZHP3X9RK8C');
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7831731953482296"
-     crossorigin="anonymous"></script>
-  <meta name="description" content="るく（ruku2008）の個人ホームページ・ポートフォリオです。様々なミニゲームや、便利ツールを簡単にWeb上で生成できる便利ツールなどを公開しています。">
 </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>るくのホームページ</title>
-    <meta name="description" content="簡易版のテキスト中心のホームページです。">
-    <link rel="stylesheet" href="style.css">
-    
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7831731953482296" crossorigin="anonymous"></script>
+<script>
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches && !location.hash){
+  document.documentElement.classList.add("veil");
+  setTimeout(()=>document.documentElement.classList.remove("veil"),6000);
+}
+</script>
 </head>
 <body>
-    <header class="site-header">
-        <div class="topline"></div>
-        <h1 class="site-title">るくのホームページ</h1>
-        <p class="lead">このページは低速通信環境でも快適に閲覧できるよう、テキスト中心の簡易版ページです。</p>
-      <p>現在メインサイトリニューアル準備中です。数ヶ月以内にGoogleサイトからgithub pagesに移行予定です。乞うご期待ください</p>
-        <p>メインサイトはこちら：<a href="https://sites.google.com/view/ruku-homepage/るくのホームページ">るくのホームページ</a></p>
-    </header>
+<nav aria-label="メニュー">
+  <a href="#profile">プロフィール</a>
+  <a href="#question">SunQ</a>
+  <a href="#works">自作ツール</a>
+  <a href="#sns">SNS</a>
+  <a href="./form/">ご意見・アドバイス</a>
+  <a href="#stats">統計情報</a>
+  <a href="#about">このサイトについて</a>
+</nav>
 
-    <main class="main-content">
-        <section>
-            <h2>プロフィール</h2>
-            <div class="profile-box">
-                <img src="./るく.jpg" alt="るくのプロフィール写真" class="profile-image">
-                <div class="profile-text">
-                    <p>名前：るく</p>
-                    <p>生年月日：2008年10月16日</p>
-                    <p>血液型：A型</p>
-                    <p>部活：生徒会執行部</p>
-                    <p>好きな色：水色</p>
-                    <p>出身地：京都府京都市</p>
-                </div>
-            </div>
-        </section>
+<header>
+  <div class="finder"><img src="./icon.jpg" alt="ペンギンのアイコン" width="200" height="200"></div>
+  <h1>るくのホームページ</h1>
+  <p>ミニゲームや便利ツールを作って公開しています。</p>
+  <a class="button" href="#works">自作ツールを見る</a>
+  <a class="lite" href="https://ruku2008.github.io/lite/">簡易版</a>
+</header>
 
-        <section>
-            <h2>質問箱</h2>
-            <p>質問箱はこちら：<a href="https://sunq.me/b6757gk17a">質問箱</a></p>
-            <p>ご意見アドバイスなど：
-                <a id="mail-link" href="#">メールはこちら</a>
-            </p>
-        </section>
+<main>
+<section id="profile">
+    <h2><small lang="en">Profile</small>プロフィール</h2>
+    <dl>
+      <dt>名前</dt><dd>るく</dd>
+      <dt>生年月日</dt><dd>2008年10月16日</dd>
+      <dt>血液型</dt><dd>A型</dd>
+      <dt>部活</dt><dd>生徒会執行部</dd>
+      <dt>好きな色</dt><dd>水色</dd>
+      <dt>出身地</dt><dd>京都府京都市</dd>
+    </dl>
+  </section>
 
-        <section>
-            <h2>各種SNSアカウントの紹介</h2>
-            <ul>
-                <li>instagram：<a href="https://www.instagram.com/ruku2008_s.h?xtok=bXB5NHV0OWxyamNk">インスタはこちら</a></li>
-                <li>Tiktok：<a href="https://tiktok.com/t/ZS9yMNFfqCFK5-B7jlU/">Tiktokはこちら</a></li>
-                <li>X（旧Twitter）：<a href="https://x.com/ruku20081016">Xはこちら</a></li>
-                <li>Threads：<a href="https://www.threads.com/@ruku_s.h">Threadsはこちら</a></li>
-                <li>Github：<a href="https://github.com/ruku2008">Githubはこちら</a></li>
-            </ul>
-            <p>その他各種SNSアカウントについては、ご意見アドバイスのリンクからまたはinstagramのDMからご連絡ください。</p>
-        </section>
+  <section id="question" class="works">
+    <div class="tile">
+      <img class="app" src="./icon-sunq.png" alt="" width="64" height="64">
+      <h2>SunQ</h2>
+      <p>気軽に送ってください！！</p>
+      <a class="button" href="https://sunq.me/b6757gk17a">SunQで送る</a>
+    </div>
+  </section>
 
-        <section>
-            <h2>自作サイトについて</h2>
-            <p>数当てゲーム：<a href="https://ruku2008.github.io/ruku-Guess-the-number/">数当てゲーム</a></p>
-            <p>ショートカットファイル作成ツール：<a href="https://ruku2008.github.io/.url-file-Generator/">Windows shortcut generator</a></p>
-        </section>
+    <section id="works" class="works">
+    <h2 class="lead">自作ツール・ゲームはこちら</h2>
+    <h2><small lang="en">Tools</small>自作ツール</h2>
+    <div class="tile">
+      <span class="emoji" aria-hidden="true">🔢</span>
+      <h2>数当てゲーム</h2>
+      <p>あなたが考えた数字を、推理して当ててくれます。</p>
+      <a class="button" href="https://ruku2008.github.io/ruku-Guess-the-number/">遊んでみる</a>
+    </div>
+    <div class="tile dark">
+      <span class="emoji" aria-hidden="true">🔗</span>
+      <h2>Shortcut Generator</h2>
+      <p>Windowsのショートカットファイル作成を、どこでも簡単に。</p>
+      <a class="button" href="https://ruku2008.github.io/.url-file-Generator/">使ってみる</a>
+    </div>
+  </section>
 
-        <section>
-            <h2>このサイトについて</h2>
-            <p>このサイトはGithub Pagesを利用した個人サイトです。</p>
-            <p>情報を悪用するなどといった行為はお控えください。</p>
-            <p>ご協力よろしくお願いします。</p>
-        </section>
-    </main>
+  <section id="sns" class="works">
+    <h2 class="lead">SNS</h2>
+    <div class="tile sns"><img src="./icon-instagram.png" alt="" width="32" height="32"><h2>Instagram</h2><a class="button" href="https://www.instagram.com/ruku2008_s.h">見てみる</a></div>
+    <div class="tile sns"><img src="./icon-tiktok.png" alt="" width="32" height="32"><h2>TikTok</h2><a class="button" href="https://tiktok.com/t/ZS9yMNFfqCFK5-B7jlU/">見てみる</a></div>
+    <div class="tile sns"><img src="./icon-x.png" alt="" width="32" height="32"><h2>X</h2><a class="button" href="https://x.com/ruku20081016">見てみる</a></div>
+    <div class="tile sns"><img src="./icon-threads.png" alt="" width="32" height="32"><h2>Threads</h2><a class="button" href="https://www.threads.com/@ruku_s.h">見てみる</a></div>
+    <div class="tile sns"><img src="./icon-github.png" alt="" width="32" height="32"><h2>GitHub</h2><a class="button" href="https://github.com/ruku2008">見てみる</a></div>
+  </section>
 
-    <script>
-        const mailAddress = "satoharuki2008+rukuhomepage@gmail.com";
-        const mailSubject = "るくのホームページお問い合わせについて";
-        const mailBody = [
-            "1. 題名（わかりやすいものでお願いします）",
-            "",
-            "2. アカウント名（匿名希望の場合は匿名と書いてください）または氏名",
-            "",
-            "3. 内容",
-            "",
-            "4. 問題があるものの写真など（必要な場合のみ）",
-            "",
-            "5. 返信が必要なのか（不要と書いた場合であっても必要に応じては返信させて頂きます）",
-            "",
-            "注意点",
-            "不適切な表現等があった場合は完全に無視させて頂きます。",
-            "",
-            "タメ口等は全然OKです！気軽にお願いします！"
-        ].join("\n");
+  <section id="contact">
+    <h2><small lang="en">Contact</small>ご意見、アドバイス等</h2>
+    <p class="actions"><a class="button" href="./form/">こちら</a></p>
+  </section>
 
-        const mailLink = document.getElementById("mail-link");
-        mailLink.href = "mailto:" + mailAddress
-            + "?subject=" + encodeURIComponent(mailSubject)
-            + "&body=" + encodeURIComponent(mailBody);
-    </script>
+  <section id="stats">
+    <h2><small lang="en">Stats</small>現在の統計情報</h2>
+    <div class="report"><iframe title="現在の統計情報" src="https://datastudio.google.com/embed/reporting/023f4d4f-892a-4182-9482-c49c22f84f10/page/fgBGG" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe></div>
+  </section>
+
+  <section id="about">
+    <h2><small lang="en">About</small>このサイトについて</h2>
+    <p><img src="./icon-github.png" alt="GitHubのアイコン" width="72" height="72" style="object-fit:contain;background:#fff;border-radius:16px"><br>
+    GitHub Pagesを用いたるくの個人サイトです。<br>
+    自作ツールや制作物の公開、SNS等のリンク集となっております。<br>
+    掲載内容やリンクは予告なく変更・削除する場合がございます。<br>
+    当サイトの利用によって生じた損害等について一切の責任を負いかねます。<br>
+    また、掲載情報の正確性・完全性を保証するものではありません。<br>
+    万が一、肖像権・著作権の侵害やバグ修正などの依頼がございましたら、上記のご意見・アドバイス欄よりお申し付けください。<br>
+    よろしくお願いします。</p>
+    <p class="policy"><strong>プライバシーポリシー</strong><br>
+    このサイトは、アクセス解析にGoogle アナリティクスを利用しています。<br>ご了承の上ご閲覧ください。</p>
+    <p>© 2023.8.17-<span id="year">2026.12.30</span> るく</p>
+  </section>
+</main>
+
+
+<script>
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const list=[...document.querySelectorAll("main h2:not(.tile h2), main .tile, main dl, main .actions, main section > p")].filter(el=>!el.closest("#about"));
+  let n=0;
+  list.forEach(el=>{
+    if(el.matches(".tile, dl")){
+      const fromLeft=n++%2===0;
+      el.classList.add("pop","drag",fromLeft?"from-l":"from-r");
+      const p=document.createElement("span");
+      p.className="puller"; p.setAttribute("aria-hidden","true");
+      p.innerHTML=[...document.querySelectorAll("#pen img")].map(i=>i.outerHTML).join("");
+      el.append(p);
+    }else el.classList.add("pop");
+  });
+  const top=el=>{let y=0; for(;el;el=el.offsetParent) y+=el.offsetTop; return y;};
+  const check=()=>list.forEach(el=>{
+    const y=top(el)-scrollY;
+    if(y<innerHeight*.85 || scrollY+innerHeight>=document.documentElement.scrollHeight-4) el.classList.add("in");
+    else if(y>innerHeight) el.classList.remove("in");
+  });
+  addEventListener("scroll",check,{passive:true});
+  addEventListener("resize",check);
+  addEventListener("load",check);
+  check();
+}
+</script>
+<div id="intro" aria-label="るくのホームページにようこそ">
+  <p>るくのホームページに<br>ようこそ！</p>
+  <div class="rider"><div class="big frames"><img src="./walk1.png" alt=""><img class="f2" src="./walk2.png" alt=""></div></div>
+</div>
+<div id="pen" class="frames" aria-hidden="true"><img src="./side1.png" alt=""><img class="f2" src="./side2.png" alt=""></div>
+<script>
+(()=>{
+  const pen=document.getElementById("pen"), intro=document.getElementById("intro");
+  const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, root=document.documentElement;
+  let last=scrollY, left=false, timer, flowing=false;
+  function follow(){
+    const max=root.scrollHeight-innerHeight;
+    const p=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
+    if(scrollY!==last) left=scrollY<last;
+    last=scrollY;
+    pen.style.transform=`translateX(${8+p*(root.clientWidth-pen.offsetWidth-16)}px) scaleX(${left?-1:1})`;
+  }
+  function flow(){
+    if(flowing || !root.classList.contains("veil")) return;
+    flowing=true;
+    intro.classList.add("flow");
+    const rider=intro.querySelector(".rider"), r=rider.getBoundingClientRect();
+    const dx=54-(r.left+r.width/2), dy=innerHeight-54-(r.top+r.height/2);
+    rider.style.transform=`translate(${dx}px,${dy}px) scale(${92/r.width})`;
+    setTimeout(()=>root.classList.remove("veil"),1900);
+  }
+  addEventListener("scroll",()=>{
+    flow(); follow();
+  },{passive:true});
+  addEventListener("resize",follow);
+  intro.addEventListener("click",flow);
+  setTimeout(flow,4500);
+  follow();
+})();
+</script>
+<script>
+(()=>{
+  const head=document.querySelector("header");
+  if(!head || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const space=document.createElement("div");
+  space.style.height="100vh";
+  const right=head.cloneNode(true);
+  head.before(space);
+  head.classList.add("curtain","l");
+  right.classList.add("curtain","r");
+  right.setAttribute("aria-hidden","true");
+  right.querySelectorAll("a").forEach(a=>a.tabIndex=-1);
+  head.after(right);
+  let cur=0, raf=0, prev=0;
+  const els=[head,right];
+  const target=()=>Math.min(1,Math.max(0,scrollY/(innerHeight*.9)));
+  function draw(now){
+    const dt=Math.min(50,now-(prev||now-16)); prev=now;
+    const goal=target();
+    cur+=(goal-cur)*(1-Math.exp(-dt/160));
+    if(Math.abs(goal-cur)<.001) cur=goal;
+    const amp=Math.sin(Math.PI*cur)*2.5, t=now/260, p=cur;
+    els.forEach((el,i)=>{
+      const top=[50.1-p*p*p*62, 0];
+      const mid=[50.1-p*12, 58-p*52];
+      const low=[50.1-p*62, 100-p*86];
+      const pts=[];
+      for(let k=0;k<=24;k++){
+        const s=k/24, a=(1-s)*(1-s), b=2*(1-s)*s, c=s*s;
+        const x=a*top[0]+b*mid[0]+c*low[0]+amp*Math.sin(s*8-t+i*1.7)*s;
+        const y=a*top[1]+b*mid[1]+c*low[1];
+        pts.push(`${i?100-x:x}% ${y}%`);
+      }
+      const side=i?"100%":"0%";
+      el.style.clipPath=`polygon(${side} 0%,${pts.join(",")},${side} ${100-p*108}%)`;
+      el.style.visibility=cur>.995?"hidden":"visible";
+      el.style.filter=`brightness(${1-Math.min(1,cur*4)*.07})`;
+      el.style.pointerEvents=cur>.2?"none":"auto";
+    });
+    raf=(cur!==goal || (cur>0 && cur<1)) ? requestAnimationFrame(draw) : 0;
+  }
+  function wake(){ if(!raf){ prev=0; raf=requestAnimationFrame(draw); } }
+  addEventListener("scroll",wake,{passive:true});
+  addEventListener("resize",wake);
+  wake();
+})();
+</script>
+<script>const d=new Date();document.getElementById("year").textContent=d.getFullYear()+"."+(d.getMonth()+1)+"."+d.getDate();</script>
+<script>if(location.protocol==="file:")document.querySelectorAll('a[href="./form/"],a[href="../"]').forEach(a=>a.href=a.getAttribute("href")+"index.html");</script>
+<script>
+(()=>{
+  const links=[...document.querySelectorAll("nav a")];
+  const ids=["profile","question","works","sns","contact","stats","about"];
+  function spy(){
+    let now="";
+    ids.forEach(id=>{ const s=document.getElementById(id); if(s && s.getBoundingClientRect().top<=innerHeight*.4) now=id; });
+    if(scrollY+innerHeight>=document.documentElement.scrollHeight-4) now="about";
+    links.forEach(a=>{
+      const h=a.getAttribute("href");
+      a.classList.toggle("current", h==="#"+now || (now==="contact" && h.startsWith("./form/")));
+    });
+  }
+  addEventListener("scroll",spy,{passive:true});
+  addEventListener("resize",spy);
+  spy();
+})();
+</script>
 </body>
 </html>
