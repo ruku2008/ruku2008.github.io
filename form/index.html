@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ご意見、アドバイス等｜るくのホームページ</title>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHP3X9RK8C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZHP3X9RK8C');
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<section id="contact">
+    <h2><small lang="en">Contact</small>ご意見、アドバイス等</h2>
+    <p class="actions">
+      <a class="button sub" id="mail-link" href="#">こちら</a>
+      <a class="button sub" id="gmail-link" href="#" target="_blank" rel="noopener">Gmailで開く</a>
+    </p>
+    <p>メール画面が開かない場合はGmalで開くを押してください</p>
+  </section>
+  <p><a href="../">ホームに戻る</a></p>
+</main>
+<script>
+  const body = [
+    "🐧 るくのホームページ お問い合わせフォーム 🐧",
+    "下の「▶」の行に入力して送ってね！",
+    "",
+    "━━━━━━━━━━━━━━",
+    "📝 題名（わかりやすいもの）",
+    "▶ ",
+    "",
+    "👤 アカウント名または氏名（匿名なら「匿名」）",
+    "▶ ",
+    "",
+    "💬 内容",
+    "▶ ",
+    "",
+    "📷 写真（問題があるものなど・必要な場合のみ添付）",
+    "▶ ",
+    "",
+    "📩 返信は必要？（必要／不要）",
+    "▶ ",
+    "※不要でも、必要に応じて返信させて頂きます",
+    "━━━━━━━━━━━━━━",
+    "⚠️ 不適切な表現等があった場合は完全に無視させて頂きます",
+    "😊 タメ口等は全然OKです！気軽にお願いします！"
+].join("\r\n");
+  document.getElementById("gmail-link").href =
+    "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent("satoharuki2008+rukuhomepage@gmail.com") +
+    "&su=" + encodeURIComponent("るくのホームページお問い合わせについて") +
+    "&body=" + encodeURIComponent(body);
+  document.getElementById("mail-link").href =
+    "mailto:satoharuki2008+rukuhomepage@gmail.com?subject=" +
+    encodeURIComponent("るくのホームページお問い合わせについて") +
+    "&body=" + encodeURIComponent(body);
+</script>
+<script>if(location.protocol==="file:")document.querySelectorAll('a[href="./form/"],a[href="../"]').forEach(a=>a.href=a.getAttribute("href")+"index.html");</script>
+</body>
+</html>
