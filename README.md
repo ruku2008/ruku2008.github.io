@@ -1,5 +1,4 @@
 # 🐧 るくのホームページ
-https://ruku2008.github.io
 
 GitHub Pagesを用いた、るくの個人サイトです。
 自作ツールや制作物の公開、SNS等のリンク集となっております。
@@ -25,7 +24,6 @@ GitHub Pagesを用いた、るくの個人サイトです。
 ```
 index.html      トップページ
 form/           ご意見・アドバイスのページ
-lite/   　　　　 簡易版ページ
 *.png, icon.jpg 画像
 ```
 

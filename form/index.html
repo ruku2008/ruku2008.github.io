@@ -136,6 +136,11 @@ nav a.current{background-size:100% 3px}
 #works .tile p,#question .tile p{font-size:.95rem;margin:0 0 14px}
 #sns .tile>img,#question .tile>img.app{width:150px;height:150px;border-radius:32px;margin:0}
 .tile>.emoji{font-size:110px;line-height:1.15}
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+main{width:100%;margin-inline:0;padding-inline:max(16px,calc(50% - 360px));overflow-x:clip}
+nav{flex-wrap:nowrap;justify-content:safe center;overflow-x:auto;white-space:nowrap;gap:20px;padding-inline:16px;scrollbar-width:none}
+nav a{flex:none}
+@media (max-width:600px){header .finder img{width:160px;height:160px}header p{font-size:.9rem}h1{font-size:2rem}}
 </style>
 </head>
 <body>
