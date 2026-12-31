@@ -142,6 +142,27 @@ nav a{flex:none}
 .puller::before{display:none}
 .drag.in .puller{animation:leave 3.4s linear both}
 @keyframes leave{0%,75%{opacity:1;translate:0 0}100%{opacity:0;translate:70px 0}}
+.from-l .puller,.from-r .puller{bottom:6px;width:80px;height:84px}
+.from-l .puller{left:auto;right:6px}
+.from-r .puller{right:auto;left:6px}
+.drag.in .puller{animation:none;opacity:1;translate:0 0}
+.drag .puller img{animation-iteration-count:8}
+.drag .puller img.f2{animation-fill-mode:none}
+dl.drag{padding-bottom:96px}
+.pop.drag.in{animation:drag 4s linear both,step .3s ease-in-out 14 alternate}
+.drag .puller img{animation-iteration-count:13}
+.tile.pop.drag.in>:not(.puller),dl.pop.drag.in>:not(.puller){transition-delay:4s}
+.pop.drag>.puller,.pop.drag.in>.puller{opacity:1!important;translate:0 0!important;transition:none!important}
+.pop.drag,.pop.drag.in{animation:none;transition:transform .2s ease-out;opacity:1}
+.pop.drag.moving{animation:step .3s ease-in-out infinite alternate}
+.drag.moving .puller img{animation-iteration-count:infinite}
+.drag:not(.moving) .puller img{animation:none}
+.drag:not(.moving) .puller img.f2{opacity:0}
+.pop:not(.drag),.pop.drag>:not(.puller){opacity:1!important;transform:none;translate:0 0!important;filter:none!important;transition:none!important}
+#works .tile,#sns .tile,#question .tile{width:min(100%,600px);aspect-ratio:auto;height:360px}
+#sns .tile>img,#question .tile>img.app{width:180px;height:180px;border-radius:38px}
+.tile>.emoji{font-size:128px}
+#works .tile>img.app{width:160px;height:160px;margin:0;padding:0;border-radius:22%;object-fit:cover;background:none}
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHP3X9RK8C"></script>
@@ -205,13 +226,13 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches && !location.hash){
     <h2 class="lead">自作ツール・ゲームはこちら</h2>
     <h2><small lang="en">Tools</small>自作ツール</h2>
     <div class="tile">
-      <span class="emoji" aria-hidden="true">🔢</span>
+      <img class="app" src="./icon-guess.png" alt="数当てゲームのアイコン" width="180" height="180">
       <h2>数当てゲーム</h2>
       <p>あなたが考えた数字を、推理して当ててくれます。</p>
       <a class="button" href="https://ruku2008.github.io/ruku-Guess-the-number/">遊んでみる</a>
     </div>
     <div class="tile dark">
-      <span class="emoji" aria-hidden="true">🔗</span>
+      <img class="app" src="./icon-shortcut.png" alt="Shortcut Generatorのアイコン" width="160" height="160">
       <h2>Shortcut Generator</h2>
       <p>Windowsのショートカットファイル作成を、どこでも簡単に。</p>
       <a class="button" href="https://ruku2008.github.io/.url-file-Generator/">使ってみる</a>
@@ -272,6 +293,18 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
   const check=()=>list.forEach(el=>{
     const y=top(el)-scrollY;
     const line=el.classList.contains("drag") ? Math.max(innerHeight*.3, innerHeight-el.offsetHeight-70) : innerHeight*.85;
+    if(el.classList.contains("drag") && !el.classList.contains("in")){
+      let x=0; for(let n=el;n;n=n.offsetParent) x+=n.offsetLeft;
+      el.style.setProperty("--from",(el.classList.contains("from-l") ? -(x+el.offsetWidth-70) : innerWidth-x-70)+"px");
+    }
+    if(el.classList.contains("drag")){
+      const p=Math.min(1,Math.max(0,(innerHeight-y)/(innerHeight*.4)));
+      let x=0; for(let n=el;n;n=n.offsetParent) x+=n.offsetLeft;
+      const from=el.classList.contains("from-l") ? -(x+el.offsetWidth-70) : innerWidth-x-70;
+      el.style.transform=`translateX(${from*(1-p)}px)`;
+      el.classList.toggle("moving",p>0&&p<1);
+      return;
+    }
     if(y<line || scrollY+innerHeight>=document.documentElement.scrollHeight-4) el.classList.add("in");
     else if(y>innerHeight) el.classList.remove("in");
   });
